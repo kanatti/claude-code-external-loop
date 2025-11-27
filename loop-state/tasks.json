@@ -1,0 +1,10 @@
+{
+  "pending": [
+    "demo/project-a",
+    "demo/project-b",
+    "demo/project-c"
+  ],
+  "current": null,
+  "completed": [],
+  "failed": []
+}

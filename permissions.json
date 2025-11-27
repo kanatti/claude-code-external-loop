@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(demo/**/*)",
+      "Edit(loop-state/**/*)",
+      "Write(demo/**/*)",
+      "Write(loop-state/**/*)",
+      "Bash(mv:*)"
+    ]
+  }
+}
